@@ -47,7 +47,6 @@ export default function PortadaCine({ agendar, mediaMaraton }: { agendar: string
         <div className="cine-acc"><a className="cine-btn blanco" href={agendar}>Agendar reunión</a></div>
         <p className="cine-lema der">El éxito está<br />en el sur.</p>
       </div>
-      <a className="cine-esq br" href="mailto:contacto@fractalechile.com">Escríbenos<br />contacto@fractalechile.com&nbsp;→</a>
     </section>
   );
 }

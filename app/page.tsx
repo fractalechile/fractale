@@ -198,22 +198,18 @@ export default function Portada() {
               <h2 className="headline">Nuestra red de alianzas oficiales.</h2>
               <p className="lead muted" style={{ maxWidth: "34ch", marginLeft: "auto", marginRight: "auto" }}>Para que nuestros atletas entrenen con los mejores estándares del país.</p>
             </div>
-            <div className="allies">
-              <article><div className="logo"><img className="l-patagonia" src="/assets/marcas/patagonia-medical-hd.png" alt="Patagonia Medical" /></div>
-                <h4>Patagonia Medical</h4><p>Laboratorio y centro médico integral especializado en alta competencia.</p></article>
-              <article><div className="logo"><img className="l-ua" src="/assets/marcas/under-armour.png" alt="Under Armour" /></div>
-                <h4>Under Armour</h4><p>Indumentaria e ingeniería deportiva que viste y equipa a nuestra nómina.</p></article>
-              <article><div className="logo"><img className="l-winkler" src="/assets/marcas/winkler-nutrition.png" alt="Winkler Nutrition" /></div>
-                <h4>Winkler Nutrition</h4><p>Empresa chilena de suplementos deportivos y alimenticios.</p></article>
-            </div>
-            <p className="allies-tit">Colaboradores.</p>
-            <div className="allies" style={{ marginTop: 24 }}>
-              <article><div className="logo"><img className="l-fthaus" src="/assets/marcas/fthaus-oficial.png" alt="FTHAUS" /></div>
-                <h4>FTHAUS</h4><p>Centro clínico y de entrenamiento de vanguardia técnica y metodológica.</p></article>
-              <article><div className="logo"><img className="l-redbull" src="/assets/marcas/red-bull.png" alt="Red Bull" /></div>
-                <h4>Red Bull</h4><p>Referente mundial en el apoyo al deporte de alto rendimiento.</p></article>
-              <article><div className="logo"><img className="l-oxxean" src="/assets/marcas/oxxean.png" alt="Oxxean" /></div>
-                <h4>Oxxean</h4><p>Empresa del sur que respalda a nuestros atletas en su propio territorio.</p></article>
+            <div className="evento-marcas" id="eventos" style={{ marginTop: 40, marginBottom: 40 }}>
+              <img className="evento-fondo" src="/assets/fotos/puerto-montt.jpg" alt="Vista de Puerto Montt y su bahía" />
+              <div className="evento-grid apilado">
+              <div className="evento-fila">{MARCAS.slice(0, 4).map((m) => <span key={m.nombre}><img src={m.logo} alt={m.nombre} /></span>)}</div>
+              <div className="evento-txt">
+                <p className="k">Eventos y marcas</p>
+                <h2>Tu marca, donde el sur se encuentra.</h2>
+                <p>Llevamos a tu marca a los eventos deportivos del sur de Chile, con presencia real en cada punto de contacto: recuperación, race village, premiación y contenido.</p>
+                <a className="btn btn-white" href={SUMAR_MARCA}>Sumar mi marca a un evento</a>
+              </div>
+              <div className="evento-fila">{MARCAS.slice(4, 8).map((m) => <span key={m.nombre}><img src={m.logo} alt={m.nombre} /></span>)}</div>
+              </div>
             </div>
             <article className="force" aria-label="Distribuidores oficiales de Force Human">
               <div className="force-txt">
@@ -230,25 +226,6 @@ export default function Portada() {
             <div className="pertenencia">
               <b>Sentido de pertenencia.</b>
               <p>Atletas orgullosos de su origen, respaldados por una estructura que nada tiene que envidiar a las grandes capitales latinoamericanas.</p>
-            </div>
-          </div>
-        </section>
-
-        {/* eventos */}
-        <section id="eventos" style={{ paddingTop: 0 }}>
-          <div className="wide">
-            <div className="evento-marcas">
-              <img className="evento-fondo" src="/assets/fotos/puerto-montt.jpg" alt="Vista de Puerto Montt y su bahía" />
-              <div className="evento-grid apilado">
-              <div className="evento-fila">{MARCAS.slice(0, 4).map((m) => <span key={m.nombre}><img src={m.logo} alt={m.nombre} /></span>)}</div>
-              <div className="evento-txt">
-                <p className="k">Eventos y marcas</p>
-                <h2>Tu marca, donde el sur se encuentra.</h2>
-                <p>Llevamos a tu marca a los eventos deportivos del sur de Chile, con presencia real en cada punto de contacto: recuperación, race village, premiación y contenido.</p>
-                <a className="btn btn-white" href={SUMAR_MARCA}>Sumar mi marca a un evento</a>
-              </div>
-              <div className="evento-fila">{MARCAS.slice(4, 8).map((m) => <span key={m.nombre}><img src={m.logo} alt={m.nombre} /></span>)}</div>
-              </div>
             </div>
           </div>
         </section>
