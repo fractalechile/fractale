@@ -65,6 +65,7 @@ const MEDIA_MARATON = "https://www.mediamaratonrutadelosulmos.cl/";
 const ESCRIBIR = "mailto:contacto@fractalechile.com?subject=Contacto%20desde%20fractalechile.com&body=Hola%20FRACTALE%2C%20";
 const SUMAR_MARCA = "mailto:contacto@fractalechile.com?subject=Quiero%20sumar%20mi%20marca%20a%20un%20evento&body=Hola%20FRACTALE%2C%20me%20interesa%20sumar%20mi%20marca%20a%20un%20evento.";
 const AGENDAR = "mailto:contacto@fractalechile.com?subject=Inter%C3%A9s%20en%20agendar%20una%20reuni%C3%B3n&body=Hola%20FRACTALE%2C%20me%20interesa%20agendar%20una%20reuni%C3%B3n.";
+const WHATSAPP = "https://wa.me/56958991823?text=Hola%20FRACTALE%2C%20quiero%20conversar";
 const WHATSAPP_FORCE = "https://wa.me/56958991823?text=hola%20fractale!%20quiero%20cotizar%20mis%20suplementos";
 
 export default function Portada() {
@@ -148,18 +149,6 @@ export default function Portada() {
           </div>
         </section>
 
-        <section className="final" id="contacto">
-          <div className="wrap">
-            <p className="eyebrow mini">¿Cuál es tu meta?</p>
-            <h2 className="headline">El deporte en el sur cambió. Sea parte del liderazgo.</h2>
-            <p className="lead">Las marcas pioneras no esperan a que los mercados se consoliden: los construyen.</p>
-            <div className="ctas">
-              <a className="btn btn-blue" href={ESCRIBIR}>Escribir a FRACTALE</a>
-              <a className="btn btn-line" href="https://instagram.com/fractale.cl" target="_blank" rel="noopener">Seguir en Instagram</a>
-            </div>
-          </div>
-        </section>
-
         {/* acompañamiento 360 */}
         <section id="acompanamiento" className="gray">
           <div className="wide">
@@ -188,6 +177,27 @@ export default function Portada() {
                 </article>
               ))}
             </div>
+            <div className="pertenencia">
+              <b>Sentido de pertenencia.</b>
+              <p>Atletas orgullosos de su origen, respaldados por una estructura que nada tiene que envidiar a las grandes capitales latinoamericanas.</p>
+            </div>
+          </div>
+        </section>
+
+        {/* propuesta b2b */}
+        <section id="marcas" className="gray">
+          <div className="wrap">
+            <div className="center">
+              <h2 className="headline">¿Por qué aliarse con FRACTALE?</h2>
+              <p className="lead muted">Posicionamiento, visibilidad y retorno.</p>
+            </div>
+            <div className="bento razones">
+              <div className="b"><b>Territorio exclusivo</b><p>Tu marca, unida al orgullo del sur.</p></div>
+              <div className="b"><b>Retorno medible</b><p>Activaciones alineadas a tus KPI.</p></div>
+              <div className="b"><b>Atletas de élite</b><p>Historias reales de alto rendimiento.</p></div>
+              <div className="b"><b>Impacto social</b><p>Desarrollo deportivo local.</p></div>
+              <div className="b"><b>Cero carga operativa</b><p>Lo gestionamos de principio a fin.</p></div>
+            </div>
           </div>
         </section>
 
@@ -196,7 +206,7 @@ export default function Portada() {
           <div className="wrap">
             <div className="center">
               <h2 className="headline">Nuestra red de alianzas oficiales.</h2>
-              <p className="lead muted" style={{ maxWidth: "34ch", marginLeft: "auto", marginRight: "auto" }}>Para que nuestros atletas entrenen con los mejores estándares del país.</p>
+              <p className="lead muted" style={{ maxWidth: "34ch", marginLeft: "auto", marginRight: "auto" }}>Marcas que ya apuestan por el deporte del sur.</p>
             </div>
             <div className="evento-marcas" id="eventos" style={{ marginTop: 40, marginBottom: 40 }}>
               <img className="evento-fondo" src="/assets/fotos/puerto-montt.jpg" alt="Vista de Puerto Montt y su bahía" />
@@ -223,27 +233,6 @@ export default function Portada() {
                 {FORCE.map(([n, d]) => <div key={n}><b>{n}</b><span>{d}</span></div>)}
               </div>
             </article>
-            <div className="pertenencia">
-              <b>Sentido de pertenencia.</b>
-              <p>Atletas orgullosos de su origen, respaldados por una estructura que nada tiene que envidiar a las grandes capitales latinoamericanas.</p>
-            </div>
-          </div>
-        </section>
-
-        {/* propuesta b2b */}
-        <section id="marcas" className="gray">
-          <div className="wrap">
-            <div className="center">
-              <h2 className="headline">¿Por qué aliarse con FRACTALE?</h2>
-              <p className="lead muted">Posicionamiento, visibilidad y retorno.</p>
-            </div>
-            <div className="bento razones">
-              <div className="b"><b>Territorio exclusivo</b><p>Su marca, unida al orgullo del sur.</p></div>
-              <div className="b"><b>Retorno medible</b><p>Activaciones alineadas a sus KPI.</p></div>
-              <div className="b"><b>Atletas de élite</b><p>Historias reales de alto rendimiento.</p></div>
-              <div className="b"><b>Impacto social</b><p>Desarrollo deportivo local.</p></div>
-              <div className="b"><b>Cero carga operativa</b><p>Lo gestionamos de principio a fin.</p></div>
-            </div>
           </div>
         </section>
 
@@ -260,21 +249,18 @@ export default function Portada() {
           </div>
         </section>
 
-        {/* deportistas y marcas */}
-        <div className="unete-zona">
-          <article className="unete">
-            <div className="unete-in">
-              <img src="/assets/symbol-dark.png" alt="" aria-hidden="true" />
-              <div>
-                <h2>Soy deportista o marca</h2>
-                <p>Conversemos cómo impulsar tu carrera o integrar tus objetivos comerciales en nuestra estructura.</p>
-              </div>
-              <a className="btn btn-white" href={AGENDAR}>Agendar reunión</a>
+        {/* cierre: contacto */}
+        <section className="final" id="contacto">
+          <div className="wrap">
+            <p className="eyebrow mini">Soy deportista o marca</p>
+            <h2 className="headline">El deporte en el sur cambió. Sé parte del liderazgo.</h2>
+            <p className="lead">Conversemos cómo impulsar tu carrera o integrar tus objetivos comerciales en nuestra estructura.</p>
+            <div className="ctas">
+              <a className="btn btn-blue" href={AGENDAR}>Agendar reunión</a>
+              <a className="btn btn-line" href={WHATSAPP} target="_blank" rel="noopener">Escribir por WhatsApp</a>
             </div>
-          </article>
-        </div>
-
-        {/* llamada final */}
+          </div>
+        </section>
 
       </main>
 

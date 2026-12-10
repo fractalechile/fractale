@@ -2,13 +2,13 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.SITE_URL || "http://localhost:3000"),
+  metadataBase: new URL(process.env.SITE_URL || "https://www.fractalechile.com"),
   title: "FRACTALE Sport Management · El éxito está en el sur",
   description:
     "Plataforma integral de gestión y marketing deportivo en el sur de Chile. Acompañamiento 360° al atleta, eventos de alto estándar y alianzas de marca con retorno medible. Puerto Montt, Región de Los Lagos.",
   manifest: "/manifest.webmanifest",
   icons: {
-    icon: "/icons/icon-192.png",
+    icon: [{ url: "/icons/icon-192.png", sizes: "192x192" }],
     apple: "/icons/apple-touch-icon.png",
   },
   openGraph: {

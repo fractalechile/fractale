@@ -1264,3 +1264,15 @@ body:has(.fondo-portada) footer a[href^="mailto"],.fondo-portada ~ * .pie-unico 
 .mm-cinta b{color:#2AA8A3 !important}
 .pie-unico a[href^="mailto"]{color:#2AA8A3 !important}
 .fondo-portada ~ main .razones .b b{color:#2AA8A3 !important}
+/* bajada de la portada */
+.cine-centro-in{display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 16px}
+.cine-bajada{margin:18px 0 0;font-family:var(--f-mono),monospace;font-size:clamp(12px,1.2vw,15px);letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.85);text-shadow:0 2px 14px rgba(0,0,0,.6);opacity:0;animation:cine-entra 1s cubic-bezier(.2,.7,.2,1) .5s forwards;max-width:34ch}
+@media(prefers-reduced-motion:reduce){.cine-bajada{animation:none;opacity:1}}
+.cine-bajada{max-width:none;font-size:clamp(11px,1.15vw,14px)}
+@media(max-width:734px){.cine-bajada{max-width:30ch;line-height:1.5}}
+/* legibilidad en celular */
+@media(max-width:734px){
+  .cine-lema{font-size:11px!important;letter-spacing:.06em!important;line-height:1.35}
+  .pie-unico a{display:inline-flex;align-items:center;min-height:40px;padding:0 6px}
+  .force-productos span{font-size:11px}
+}

@@ -39,7 +39,10 @@ export default function PortadaCine({ agendar, mediaMaraton }: { agendar: string
       </div>
 
       <div className="cine-centro">
+        <div className="cine-centro-in">
         <h1 className="cine-titulo"><img src="/assets/fractale-oficial.png" alt="FRACTALE Sport Management" width={1200} height={218} /></h1>
+        <p className="cine-bajada">Gestionamos atletas y conectamos marcas con el deporte del sur.</p>
+        </div>
       </div>
 
       <div className="cine-esq bl">
